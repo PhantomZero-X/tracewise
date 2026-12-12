@@ -1,0 +1,26 @@
+{
+  "name": "osint-lens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ethical OSINT lookups for usernames, emails and phone numbers. Public data only. SSR on Next.js.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "update-data": "node scripts/update-data.mjs"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.12.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  },
+  "engines": { "node": ">=20.9" }
+}
