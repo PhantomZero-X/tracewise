@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /tracewise/scan/
+
+Sitemap: https://phantomzero-x.github.io/tracewise/sitemap.xml
